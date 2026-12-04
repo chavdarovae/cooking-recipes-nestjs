@@ -21,6 +21,7 @@ async function bootstrap() {
         'http://localhost:5173',
         'https://cooking-recipes-reactjs.onrender.com',
         'https://cooking-recipes-angular.onrender.com',
+        'https://cooking-recipes-angular-signal-store.onrender.com',
     ];
 
     app.enableCors({
