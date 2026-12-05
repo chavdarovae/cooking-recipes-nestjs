@@ -22,6 +22,7 @@ async function bootstrap() {
         'https://cooking-recipes-reactjs.onrender.com',
         'https://cooking-recipes-angular.onrender.com',
         'https://cooking-recipes-angular-signal-store.onrender.com',
+        'https://cooking-recipes-angualr-ngrx.onrender.com',
     ];
 
     app.enableCors({
