@@ -75,6 +75,15 @@ export class UserController {
         return await this.authService.getAllUsers(query);
     }
 
+    @Get('accounts/:id')
+    @UseGuards(AdminGuard)
+    @UsePipes(new ValidationPipe())
+    async getUserById(
+        @Param('id') id: string,
+    ): Promise<ResponseUserDTO | null> {
+        return await this.authService.getUserById(id);
+    }
+
     @Post('accounts')
     @UseGuards(AdminGuard)
     @UsePipes(new ValidationPipe())
